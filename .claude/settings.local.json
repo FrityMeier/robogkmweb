@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s --ftp-ssl ftp://w01e7605.kasserver.com/includes/layout.php --user \"f01843f9:pnDKcrHjb\\(NBfn7m7oHc\" -T \"c:/Users/FrityMeier/OneDrive - 116771 Gymnasium Korntal-Münchingen/Desktop/robogkmweb/includes/layout.php\")"
+    ]
+  }
+}
